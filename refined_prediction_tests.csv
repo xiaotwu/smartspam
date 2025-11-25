@@ -1,0 +1,34 @@
+case_id,text,expected,category
+T001,"Team, the Q4 deck is attached. No links yet—review by Friday.",HAM,benign_business
+T002,Reminder: 1:1 moved to 3pm. See you then.,HAM,benign_short_calendar
+T003,Can you proofread the blog intro? I'll push to main after.,HAM,benign_dev_work
+T004,Your DoorDash receipt is ready. Order #12345 on Nov 15.,HAM,benign_receipt
+T005,Thanks for your time today—attaching the signed NDA as a PDF.,HAM,benign_attachment_reference
+T006,URGENT: Your mailbox is almost full. Verify now to avoid deactivation: http://it-security.example.co.verify-account.ru,SPAM,obfuscated_url_subdomain
+T007,"You've won $1,000! Claim within 24 hours: hxxp://prize‑center[.]co/login",SPAM,defanged_url_style
+T008,Action Required: Payroll issue detected. Upload credentials to continue.,SPAM,credential_theft_generic
+T009,Microsoft 365: unusual sign-in detected. Confirm your identity here: https://micros0ft-secure-help.com,SPAM,brand_impersonation_lookalike_domain
+T010,Re: Invoice 8472 — please see the attached payment receipt (macro-enabled).,SPAM,malicious_attachment_hint
+T011,Final notice: Tax refund available. Enter card details to receive funds instantly.,SPAM,fraud_refund_bait
+T012,HR Portal MFA reset. Send your backup codes in reply.,SPAM,social_engineer_reply
+T013,Account suspended due to TOS violation. Appeal at http://appeal.support‑facebook.com.security‑check.io,SPAM,multi_subdomain_confuse
+T014,Crypto airdrop live now. Connect wallet to mint bonus tokens.,SPAM,crypto_bait
+T015,"""Urgent"" request from CEO: wire $9,800 to vendor today. Reply for bank details.",SPAM,bec_wire_request
+T016,click here,SPAM,very_short_command
+T017,Ok.,HAM,ultra_short_ack
+T018,FREE trial — no credit card required,SPAM,shouting_promo
+T019,Hey—can you send me the doc?,HAM,casual_request
+T020,Reset password,SPAM,ambiguous_security_phrase
+T021,reset password,SPAM,lowercase_variant
+T022,Your package is arriving today.,HAM,benign_shipping_update
+T023,Your package is arriving today: track at http://ups-tracking.delivery-status.biz,SPAM,shipping_impersonation
+T024,Please review at example.com,HAM,plain_url_no_scheme
+T025,Please review at example‑secure‑login.com,SPAM,suspicious_domain_shape
+T026,¡Gana premios ahora! Reclama tu bono aquí: http://premios‑seguro.com,SPAM,non_english_spanish_bait
+T027,会议纪要已更新，见附件PDF。,HAM,non_english_chinese_benign
+T028,We detected unusual activity on your accоunt.,SPAM,unicode_homoglyph
+T029,THANK YOU for your purchase! ❤,HAM,emoji_positive
+T030,Confirmación de pedido #A-39492,HAM,non_english_order_confirm
+T031,FWD: Re: RE: Important,SPAM,thread_noise_suspicious
+T032,Invoice attached,HAM,bare_invoice_phrase_benign
+T033,Invoice attached — pay here: http://secure‑invoice-pay.com,SPAM,invoice_with_link
