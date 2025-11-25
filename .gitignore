@@ -1,0 +1,16 @@
+# Ignore everything
+*
+
+# Unignore specific files
+!Phishing_Email.csv
+!smartspam.ipynb
+!smartspam_synthetic_eval.csv
+!smartspam_split_80_20.csv
+!smartspam_dataset_cleaned.csv
+!README.md
+!main.py
+!.gitignore
+
+# Unignore the folder and its contents
+!gmail-spam-helper
+!gmail-spam-helper/*

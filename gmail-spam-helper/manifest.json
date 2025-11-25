@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Gmail Spam Classifier Demo",
+  "version": "1.0",
+  "description": "Use local BERT model to classify Gmail emails as SPAM or HAM.",
+  "permissions": ["scripting", "activeTab"],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
